@@ -226,5 +226,54 @@
         }
       ]
     }
+  },
+  "eosParams": {
+    "ae": {
+      "firstYears": 5,
+      "daysFirst": 21,
+      "daysLater": 30,
+      "capMonths": 24,
+      "arbitraryMaxMonths": 3
+    },
+    "sa": {
+      "firstYears": 5,
+      "firstFactor": 0.5,
+      "laterFactor": 1,
+      "resignStep1Years": 2,
+      "resignStep2Years": 5,
+      "resignStep3Years": 10,
+      "resignShare0": 0,
+      "resignShare1": 0.3333333333333333,
+      "resignShare2": 0.6666666666666666,
+      "art77DaysPerYear": 15,
+      "art77MinMonths": 2
+    },
+    "qa": {
+      "minYears": 1,
+      "daysPerYear": 21,
+      "noticeLongAfterYears": 2,
+      "noticeShortDays": 30,
+      "noticeLongDays": 60
+    },
+    "bh": {
+      "firstYears": 3,
+      "firstFactor": 0.5,
+      "laterFactor": 1,
+      "shortServiceDays": 91,
+      "compDaysPerMonth": 2,
+      "compMinMonths": 1,
+      "compMaxMonths": 12,
+      "arbitraryExtra": 0.5
+    },
+    "om": {
+      "newLawDate": "2023-07-31",
+      "oldFirstYears": 3,
+      "oldFirstFactor": 0.5,
+      "oldLaterFactor": 1,
+      "newFactor": 1,
+      "noticeDays": 30,
+      "arbitraryMinMonths": 3,
+      "arbitraryMaxMonths": 12
+    }
   }
 }
